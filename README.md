@@ -55,3 +55,68 @@ from sklearn.linear_model import LinearRegression
 
 reg = LinearRegression()
 reg.fit(X_train, y_train)
+📉 Model Evaluation
+
+Metrics used:
+
+R² Score
+Mean Squared Error (MSE)
+Root Mean Squared Error (RMSE)
+from sklearn.metrics import r2_score
+
+r2_score(y_test, predictions)
+📷 Visualization
+
+The project includes:
+
+Scatter plot of study hours vs scores
+Regression line showing the relationship between input and output
+▶️ How to Run
+Clone the repository
+git clone https://github.com/your-username/student-study-hours-prediction.git
+Install dependencies
+pip install numpy pandas matplotlib seaborn scikit-learn
+Run the notebook
+jupyter notebook Student_study_hours.ipynb
+📁 Project Structure
+Student-Study-Hours-Prediction/
+│
+├── Student_study_hours.ipynb
+├── Student study hours.csv
+├── README.md
+└── requirements.txt
+🎯 Learning Outcomes
+
+Through this project, I learned:
+
+Data preprocessing with Pandas
+Train-test split methodology
+Simple Linear Regression
+Model evaluation techniques
+Data visualization using Matplotlib
+Machine Learning workflow using Scikit-learn
+👨‍💻 Author
+
+Mahesh Arumulla
+
+B.Sc Data Science Graduate
+Interested in Data Science, Machine Learning, and AI
+⭐ Future Improvements
+Add multiple features for prediction
+Compare different regression algorithms
+Deploy the model using Streamlit or Flask
+Build an interactive web application
+
+If you found this project useful, please consider giving it a ⭐ on GitHub.
+
+
+For GitHub, I also recommend adding a `requirements.txt` file:
+
+```text
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+This will make your repository look more professional and easier for recruiters to review.
