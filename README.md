@@ -157,7 +157,7 @@ Student-Score-Prediction/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/student-score-prediction.git
+git clone https://github.com/MaheshArumulla/student-score-prediction.git
 ```
 
 ### Navigate to Project Directory
